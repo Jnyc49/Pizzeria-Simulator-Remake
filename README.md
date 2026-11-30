@@ -2,7 +2,7 @@
 Juego hecho en Clickteam Fusion 2.5 Developer Edition que subí en junio de este año, pero empecé a desarrollar en abril/mayo de 2025.
 
 ## Contexto
-Este proyecyo es un remake del primer juego que hice, *"Pizzería Simulator"*, en julio de 2024. Aquella primera versión era a su vez una recreación (bastante pobre) de otro juego del mismo nombre que me gustaba mucho hace unos años, así que prácticamente no hay ni una sola idea original aquí, aunque todo el código sí está hecho completamente por mí. A pesar de ello, le tengo bastante cariño a este proyecto porque me enseñó a programar cosas en Clickteam Fusion que hace un tiempo no me podía ni imaginar, siendo la más importante aprender a crear un sistema de guardado.
+Este proyecto es un remake del primer juego que hice, *"Pizzería Simulator"*, en julio de 2024. Aquella primera versión era a su vez una recreación (bastante pobre) de otro juego del mismo nombre que me gustaba mucho hace unos años, así que prácticamente no hay ni una sola idea original aquí, aunque todo el código sí está hecho completamente por mí. A pesar de ello, le tengo bastante cariño a este proyecto porque me enseñó a programar cosas en Clickteam Fusion que hace un tiempo no me podía ni imaginar, siendo la más importante aprender a crear un sistema de guardado.
 
 
 ## Instrucciones
